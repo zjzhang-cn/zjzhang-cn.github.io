@@ -1,1 +1,7 @@
 # zjzhang-cn.github.io
+
+个人主页 · 一些可以直接在浏览器里玩的小作品。
+
+## 作品
+
+- 🏘️ [体素小镇 Voxel Town](https://zjzhang-cn.github.io/voxel-town/) — 单文件 Three.js 体素小镇：程序化街区、昼夜四季，附带波次守卫射击玩法（[源码](https://github.com/zjzhang-cn/voxel-town)）
